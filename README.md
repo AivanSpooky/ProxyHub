@@ -120,7 +120,7 @@ ProxyHub/
   backend/
   frontend/
   desktop/
-  imgs/              # скриншоты для README (Git LFS)
+  imgs/ 
   docker-compose.yml
-  .env.example
+  .env
 ```
