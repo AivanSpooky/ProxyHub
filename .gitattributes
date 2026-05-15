@@ -1,1 +1,7 @@
 backend/entrypoint.sh text eol=lf
+
+imgs/*.png filter=lfs diff=lfs merge=lfs -text
+imgs/*.jpg filter=lfs diff=lfs merge=lfs -text
+imgs/*.jpeg filter=lfs diff=lfs merge=lfs -text
+imgs/*.gif filter=lfs diff=lfs merge=lfs -text
+imgs/*.webp filter=lfs diff=lfs merge=lfs -text

@@ -73,6 +73,16 @@ curl http://localhost:8000/api/health
 
 Подробнее только про десктоп: [`desktop/README.md`](desktop/README.md).
 
+## Пример работы
+
+![register](imgs/register.png)
+
+![key-log](imgs/key-log.png)
+
+![profile](imgs/profile.png)
+
+![client](imgs/client.png)
+
 ## API
 
 - `POST /api/auth/register` - регистрация, ключ уходит в Celery на почту  
@@ -107,9 +117,10 @@ docker compose run --rm --entrypoint sh backend -c "alembic upgrade head && pyte
 
 ```
 ProxyHub/
-  .env
-  backend/     
-  frontend/    
-  desktop/     
+  backend/
+  frontend/
+  desktop/
+  imgs/              # скриншоты для README (Git LFS)
   docker-compose.yml
+  .env.example
 ```
